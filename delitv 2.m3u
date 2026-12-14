@@ -1,65 +1,65 @@
 #EXTM3U
 #EXTINF:-1 group-title="TV Aberta",CNT
 http://186.219.52.187/cnt/index.m3u8
-#EXTINF:-1 group-title="TV Aberta",RedeTV!
+#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-HUc16HfletI/Xk70fFB40uI/AAAAAAAACGg/dBpqILiwhXEA3Fc8oQo36AIbTkKmkJZewCLcBGAsYHQ/s1600/redetv.png" group-title="TV Aberta",RedeTV!
 http://170.83.16.50/REDE_TV/index.m3u8
-#EXTINF:-1 group-title="TV Aberta",RedeTV! (Alt)
+#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-HUc16HfletI/Xk70fFB40uI/AAAAAAAACGg/dBpqILiwhXEA3Fc8oQo36AIbTkKmkJZewCLcBGAsYHQ/s1600/redetv.png" group-title="TV Aberta",RedeTV! (Alt)
 http://186.219.52.187/rede_tv/index.m3u8
-#EXTINF:-1 group-title="TV Aberta",TV Brasil
+#EXTINF:-1 tvg-logo="http://4.bp.blogspot.com/-b8D2NrA1s2c/XuaMBfQ2_DI/AAAAAAAAGTo/0RWS41wGtLUS_PQON9oJkv55C7h5SEHtwCK4BGAYYCw/s1600/TV%2BBRASIL.png" group-title="TV Aberta",TV Brasil
 http://186.219.52.187/tv_brasil/index.m3u8
-#EXTINF:-1 group-title="TV Aberta",TV Cultura
+#EXTINF:-1 tvg-logo="http://3.bp.blogspot.com/-qfKzrkmPnFo/XxLot0Cf8LI/AAAAAAAAGoQ/f4-TQf4RNskA_Uc79CCcrVh4LBEbTmxgACK4BGAYYCw/s1600/CULTURA.png" group-title="TV Aberta",TV Cultura
 http://170.83.16.50/CULTURA/index.m3u8
-#EXTINF:-1 group-title="TV Aberta",TV Cultura (Alt)
+#EXTINF:-1 tvg-logo="http://3.bp.blogspot.com/-qfKzrkmPnFo/XxLot0Cf8LI/AAAAAAAAGoQ/f4-TQf4RNskA_Uc79CCcrVh4LBEbTmxgACK4BGAYYCw/s1600/CULTURA.png" group-title="TV Aberta",TV Cultura (Alt)
 http://186.219.52.187/cultura/index.m3u8
-#EXTINF:-1 group-title="TV Aberta",TV Gazeta
+#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-iQw-T74c1Is/YBxY2ikKYPI/AAAAAAAAJyA/pFcciwizOj4n9q7qyN2dgv0CrwmnJZfFwCLcBGAsYHQ/s0/GASETA.png" group-title="TV Aberta",TV Gazeta
 http://186.219.52.187/gazeta/index.m3u8
-#EXTINF:-1 group-title="TV Aberta",TV Justiça
+#EXTINF:-1 tvg-logo="http://lh3.googleusercontent.com/-Q85ZPelOntc/YB1LglRwRpI/AAAAAAAAJ6Y/v27Vf7kqf2gKDfyYF4hMdGCehjaM760ywCLcBGAsYHQ/TV%2BJustica.png" group-title="TV Aberta",TV Justiça
 http://170.83.16.50/TV_JUSTICA/index.m3u8
-#EXTINF:-1 group-title="TV Aberta",TV Senado
+#EXTINF:-1 tvg-logo="http://vignette.wikia.nocookie.net/tvpediabrasil/images/d/db/Tvsenado.jpg/revision/latest/scale-to-width-down/340?cb=20160604222123&path-prefix=pt-br" group-title="TV Aberta",TV Senado
 http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 group-title="Filmes e Séries",AXN
 http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1 group-title="Filmes e Séries",Lifetime
 http://170.83.16.50/LIFETIME/index.m3u8
-#EXTINF:-1 group-title="Filmes e Séries",Sony Channel
+#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" group-title="Filmes e Séries",Sony Channel
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
-#EXTINF:-1 group-title="Filmes e Séries",Sony Movies
+#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" group-title="Filmes e Séries",Sony Movies
 http://170.83.16.50/SONY_MOVIES/index.m3u8
-#EXTINF:-1 group-title="Filmes e Séries",Space
+#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" group-title="Filmes e Séries",Space
 http://170.83.16.50/SPACE/index.m3u8
 #EXTINF:-1 group-title="Filmes e Séries",TCM
 http://170.83.16.50/TCM/index.m3u8
-#EXTINF:-1 group-title="Filmes e Séries",TNT
+#EXTINF:-1 tvg-logo="http://topxz.live/logos/Filmes_Series/TNT.png" group-title="Filmes e Séries",TNT
 http://170.83.16.50/TNT/index.m3u8
-#EXTINF:-1 group-title="Filmes e Séries",TNT Novelas
+#EXTINF:-1 tvg-logo="http://i.postimg.cc/XYqXKpyb/tntnovelas.png" group-title="Filmes e Séries",TNT Novelas
 http://170.83.16.50/TNT_NOVELAS/index.m3u8
-#EXTINF:-1 group-title="Filmes e Séries",TNT Séries
+#EXTINF:-1 tvg-logo="http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png" group-title="Filmes e Séries",TNT Séries
 http://170.83.16.50/TNT_SERIES/index.m3u8
-#EXTINF:-1 group-title="Esportes",BandSports
+#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-w_-8bx1hzcI/XmUJ5N5F7VI/AAAAAAAACVA/xJhpJpOiCMEJfcx7tucUtNqdLs53IFp-QCK4BGAYYCw/s400/BAND%2BSPORT.png" group-title="Esportes",BandSports
 http://170.83.16.50/BAND_SPORTS/index.m3u8
-#EXTINF:-1 group-title="Esportes",ESPN
+#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-6WHUXIszhSo/Xk70ThUHf7I/AAAAAAAACEg/SiQTddgay9gyeGmfwBsvm57Fd4glh4wfgCLcBGAsYHQ/s1600/espn.png" group-title="Esportes",ESPN
 http://170.83.16.50/ESPN/index.m3u8
-#EXTINF:-1 group-title="Esportes",Fish TV
+#EXTINF:-1 tvg-logo="http://2.bp.blogspot.com/-WkDVS4pbZUI/XmBBcYkuGyI/AAAAAAAACMY/vQW_GWMw5sMLFhcqeHvGXlge8RqdwVMHwCK4BGAYYCw/s400/FISH%2BTV.png" group-title="Esportes",Fish TV
 http://170.83.16.50/FISH_TV/index.m3u8
-#EXTINF:-1 group-title="Esportes",Fish TV (Alt)
+#EXTINF:-1 tvg-logo="http://2.bp.blogspot.com/-WkDVS4pbZUI/XmBBcYkuGyI/AAAAAAAACMY/vQW_GWMw5sMLFhcqeHvGXlge8RqdwVMHwCK4BGAYYCw/s400/FISH%2BTV.png" group-title="Esportes",Fish TV (Alt)
 http://186.219.52.187/fishtv/index.m3u8
 #EXTINF:-1 group-title="Esportes",WooHoo
 http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 group-title="Notícias",Al Jazeera
 http://170.83.16.50/ALJAZEERA/index.m3u8
-#EXTINF:-1 group-title="Notícias",BandNews
+#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-gKeB31JX8Xo/Xk70NkypJQI/AAAAAAAACDY/WvdRe4gJKEUygQHJTlYRheW18D3S3WGDwCLcBGAsYHQ/s1600/bandnews.png" group-title="Notícias",BandNews
 http://170.83.16.50/BAND_NEWS/index.m3u8
-#EXTINF:-1 group-title="Notícias",CNN Brasil
+#EXTINF:-1 tvg-logo="http://acstatic.co/logos/canais/cnn.png" group-title="Notícias",CNN Brasil
 http://170.83.16.50/CNN_BRASIL/index.m3u8
 #EXTINF:-1 group-title="Notícias",DW
 http://170.83.16.50/DW/index.m3u8
-#EXTINF:-1 group-title="Notícias",Jovem Pan News
+#EXTINF:-1 tvg-logo="http://logocanais.ddns.net/Logo/jp.png" group-title="Notícias",Jovem Pan News
 http://186.219.52.187/jp_news/index.m3u8
-#EXTINF:-1 group-title="Notícias",Record News
+#EXTINF:-1 tvg-logo="http://4.bp.blogspot.com/-nwyV2Oapghc/XmUXf5cBdNI/AAAAAAAACWs/m5dRX93VsokD8xiO7QID692c8KvL8cMUQCK4BGAYYCw/s400/RECORD%2BNEW.png" group-title="Notícias",Record News
 http://170.83.16.50/RECORD_NEWS/index.m3u8
-#EXTINF:-1 group-title="Notícias",Record News (Alt)
+#EXTINF:-1 tvg-logo="http://4.bp.blogspot.com/-nwyV2Oapghc/XmUXf5cBdNI/AAAAAAAACWs/m5dRX93VsokD8xiO7QID692c8KvL8cMUQCK4BGAYYCw/s400/RECORD%2BNEW.png" group-title="Notícias",Record News (Alt)
 http://186.219.52.187/record_news/index.m3u8
-#EXTINF:-1 group-title="Documentários",Animal Planet
+#EXTINF:-1 tvg-logo="http://topxz.live/logos/Documentarios/ANIMAL_PLANET.png" group-title="Documentários",Animal Planet
 http://170.83.16.50/ANIMAL_PLANET/index.m3u8
 #EXTINF:-1 group-title="Documentários",Arte 1
 http://170.83.16.50/ARTE_1/index.m3u8
@@ -67,7 +67,7 @@ http://170.83.16.50/ARTE_1/index.m3u8
 http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 group-title="Documentários",Canal Futura (Alt)
 http://186.219.52.187/futura/index.m3u8
-#EXTINF:-1 group-title="Documentários",Discovery Channel
+#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-gO9KQOa5_VM/Xk70PmiUxFI/AAAAAAAACD0/bActYU1lpyUhbKJQrR-parzrrGHAVIEkgCLcBGAsYHQ/s1600/discoverychannel.png" group-title="Documentários",Discovery Channel
 http://170.83.16.50/DISCOVERY_CHANNEL/index.m3u8
 #EXTINF:-1 group-title="Documentários",Discovery Home & Health
 http://170.83.16.50/DISCOVERY_HOME_HEALTH/index.m3u8
@@ -81,9 +81,9 @@ http://170.83.16.50/DISCOVERY_THEATER/index.m3u8
 http://170.83.16.50/DISCOVERY_TURBO/index.m3u8
 #EXTINF:-1 group-title="Documentários",Discovery World
 http://170.83.16.50/DISCOVERY_WORLD/index.m3u8
-#EXTINF:-1 group-title="Documentários",History
+#EXTINF:-1 tvg-logo="http://topxz.live/logos/Documentarios/HISTORY.png" group-title="Documentários",History
 http://170.83.16.50/HISTORY/index.m3u8
-#EXTINF:-1 group-title="Infantil",Cartoon Network
+#EXTINF:-1 tvg-logo="http://1.bp.blogspot.com/-aondLW2i3Nw/Xk70ObLd84I/AAAAAAAACDk/UaL7ElNQW-AaFhG-9gEv2FSWp28Cci5hACLcBGAsYHQ/s1600/cartoonnetwork.png" group-title="Infantil",Cartoon Network
 http://170.83.16.50/CARTOON/index.m3u8
 #EXTINF:-1 group-title="Infantil",Cartoonito
 http://170.83.16.50/CARTOONITO/index.m3u8
@@ -101,9 +101,9 @@ http://170.83.16.50/TLC/index.m3u8
 http://186.219.52.187/agro_canal/index.m3u8
 #EXTINF:-1 group-title="Agro",AgroMais
 http://170.83.16.50/AGRO_MAIS/index.m3u8
-#EXTINF:-1 group-title="Agro",Canal do Boi
+#EXTINF:-1 tvg-logo="http://lh3.googleusercontent.com/-Li5io6A9WcM/YB1E7Q-wmnI/AAAAAAAAJ5U/RvH5WwHsB_8wneFb_bKmVmSENvH7jydtACLcBGAsYHQ/CanaldoBoi.png" group-title="Agro",Canal do Boi
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
-#EXTINF:-1 group-title="Agro",Canal do Boi (Alt)
+#EXTINF:-1 tvg-logo="http://lh3.googleusercontent.com/-Li5io6A9WcM/YB1E7Q-wmnI/AAAAAAAAJ5U/RvH5WwHsB_8wneFb_bKmVmSENvH7jydtACLcBGAsYHQ/CanaldoBoi.png" group-title="Agro",Canal do Boi (Alt)
 http://186.219.52.187/canal_do_boi/index.m3u8
 #EXTINF:-1 group-title="Agro",Terra Viva
 http://170.83.16.50/TERRA_VIVA/index.m3u8
