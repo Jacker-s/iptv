@@ -40,8 +40,6 @@ https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 #EXTINF: tvg-logo="https://raphmx00.com/Variedades/e_fhd.png" -1 group-title="TV Aberta",TV AMPLITUDE JUARA
 https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
 #EXTINF: tvg-logo="https://upload.wikimedia.org/wikipedia/pt/1/1c/Logotipo_da_TV_Brasil.png" -1 group-title="TV Aberta",TV Brasil HD
-http://170.83.49.66:8083/TVBRASILHD/index.m3u8
-#EXTINF: tvg-logo="https://upload.wikimedia.org/wikipedia/pt/1/1c/Logotipo_da_TV_Brasil.png" -1 group-title="TV Aberta",TV Brasil HD
 http://186.219.52.187/tv_brasil/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/1/1c/Logotipo_da_TV_Brasil.png" group-title="TV Aberta",TV Brasil
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
@@ -81,8 +79,6 @@ https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qiVfsfB.png" group-title="TV Regional",Catve2
 https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rHxcraT.png" group-title="TV Regional",Classique TV Western
-https://stmv2.painelvideocast.com.br/classiquew/classiquew/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="TV Regional",COM Brasil HD
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="TV Regional",Despertar TV HD
@@ -123,22 +119,16 @@ https://stream.redeauroraplay.com.br/public/index.m3u8
 https://stream.redeauroraplay.com.br/public/index.m3u8?sw_bypass=1782001241435&sw_bypass=1782001271440
 #EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="TV Regional",Rede Familia HD
 http://186.219.52.187/rede_familia/index.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="TV Regional",Rede Meio Norte HD
-https://maystreaming.cloudecast.com/redemeio/index.m3u8
 #EXTINF: tvg-logo="https://raphmx00.com/Variedades/e_fhd.png" -1 group-title="TV Regional",Rede NGT Full HD
 https://isaocorp.cloudecast.com/ngt/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZJgD38F.png" group-title="TV Regional",RedeTV! Parana
 https://tv02.zas.media:1936/redetvparana/redetvparana/playlist.m3u8?ManoTV
-#EXTINF: tvg-logo="https://raphmx00.com/sbt.png" -1 group-title="TV Regional",SBT Interior
-https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
 #EXTINF:-1 tvg-id="sbt_rio_hd" tvg-logo="https://i.imgur.com/FO4QTRf.jpeg" group-title="TV Regional",SBT Rio HD
 https://cdn-5.nxplay.com.br/SBT_RJ/mono.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="TV Regional",SIC TV HD
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 #EXTINF: tvg-logo="http://186.202.209.140/placeholder.png" -1 group-title="TV Regional",Top TV On
 https://video05.logicahost.com.br/toptvonbrasil/toptvonbrasil/playlist.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/3tBJERH.png" -1 group-title="TV Regional",Travel Box Brazil HD
-http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rsfnv4Z.png" group-title="TV Regional",TV Aldeia
 https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eqmOhtP.png" group-title="TV Regional",TV Aliança Catarinense
@@ -153,8 +143,6 @@ https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/J2EAZPS.png" group-title="TV Regional",TV Brusque
 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/_definst_/5d880199c902eb4a1e8df00d/playlist.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/UpV2PRk.png" -1 group-title="TV Regional",TV Camara HD
-http://170.83.49.66:8083/TVCAMARAHD/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/UpV2PRk.png" -1 group-title="TV Regional",TV Camara HD
 http://186.219.52.187/tv_camara/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XJwljjR.png" group-title="TV Regional",TV Channel Network
@@ -221,8 +209,6 @@ https://video02.logicahost.com.br/tvone/tvone/playlist.m3u8
 https://5a7bcfb834237.directradios.net/otimista/livestream/playlist.m3u8
 #EXTINF: tvg-logo="https://raphmx00.com/Variedades/e_fhd.png" -1 group-title="TV Regional",TV Padre Cicero
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0FOmktl.png" tvg-name="TV Pantanal MS SD" group-title="TV Regional",TV Pantanal MS SD
-https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="TV Regional",TV Paraná Turismo HD
 http://200.189.113.201/hls/tve.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QFE6TiV.png" group-title="TV Regional",TV Passo Fundo
@@ -238,21 +224,15 @@ https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://storage.googleapis.com/soultv-prod-media/media/brand/logo-tvsonata.png" group-title="TV Regional",TV Sãonata
 https://video04.logicahost.com.br/isonata/isonata/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="TV Regional",TV Senado HD
-http://170.83.49.66:8083/TVSENADOHD/index.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="TV Regional",TV Senado HD
 http://186.219.52.187/tv_senado/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/e2K9oFJ.png" -1 group-title="TV Regional",TV Sertão Petrolina
 https://video07.logicahost.com.br/sertaopetrolina/sertaopetrolina/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/t5oUK3C.png" group-title="TV Regional",TV Sim Cachoeiro
-https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PExKWNv.png" group-title="TV Regional",TV Terceiro Anjo
 https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/zdnMTtl.png" group-title="TV Regional",TV Tropical
 https://video08.logicahost.com.br/portaldatropical02/portaldatropical02/playlist.m3u8
 #EXTINF: tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" -1 group-title="TV Regional",TV UFOP Full HD
 https://app.tvufop.com.br/hls/tvufop.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/TZF55f9.png" group-title="TV Regional",TV Viçosa
-http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
 #EXTINF: tvg-logo="https://raphmx00.com/Variedades/e_fhd.png" -1 group-title="TV Regional",TV Vila Real
 https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/jCGrjf5.png" -1 group-title="TV Regional",TV Zoom
@@ -291,10 +271,6 @@ http://170.83.16.50/ALJAZEERA/index.m3u8
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/1r5T6Pw.png" -1 group-title="Notícias",BandNews HD
 http://170.83.16.50/BAND_NEWS/index.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/1r5T6Pw.png" -1 group-title="Notícias",BandNews HD
-http://170.83.49.66:8083/BANDNEWSHD/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99951231/168x168.png?type=color_onBlack" group-title="Notícias",BBC EARTH
-https://aegis-cloudfront-1.tubi.video/bb1fc6ad-9948-42ea-aaf3-20acfcdeecac/playlist.m3u8
 #EXTINF:-1 tvg-id="bloomberg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/New_Bloomberg_Logo.svg/512px-New_Bloomberg_Logo.svg.png" group-title="Notícias",Bloomberg
 https://www.bloomberg.com/media-manifest/streams/originals-global.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/G0x4xqa.png" group-title="Notícias",Canal Metropolitano de Noticias
@@ -331,12 +307,8 @@ https://video01.logicahost.com.br/canalaugetv/canalaugetv/playlist.m3u8
 https://cdn-5.nxplay.com.br/BAND_SPORTS/mono.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/1r5T6Pw.png" -1 tvg-name="BandSports HD" group-title="Esportes",BandSports HD
 http://170.83.16.50/BAND_SPORTS/index.m3u8
-#EXTINF:-1 tvg-id="band-sports" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="Esportes",BandSports HD
-http://170.83.49.66:8083/BANDSPORTSHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/y_Z_h6wG3r9y3aVqT1wQ1dY3fU5d8W0n5M1X=s900-c-k-c0x00ffffff-no-rj" group-title="Esportes",CazéTV
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ESPN" tvg-logo="https://i.imgur.com/CkoAvYH.png" group-title="Esportes",ESPN HD
-http://170.83.49.66:8083/ESPNBRASILHD/index.m3u8
 #EXTINF:-1 tvg-id="espn_hd" tvg-logo="https://i.imgur.com/Zz2VFpL.png" group-title="Esportes",ESPN HD
 https://cdn-5.nxplay.com.br/ESPN/mono.m3u8
 #EXTINF: tvg-logo="http://www.fontedecanais.sh/logos/canais/espn.png" -1 group-title="Esportes",ESPN
@@ -363,16 +335,10 @@ https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist.m
 http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/me622pa.png" -1 group-title="Esportes",WooHoo HD
 http://186.219.52.187/woohoo/index.m3u8
-#EXTINF:-1 tvg-id="ae_hd" tvg-logo="https://imgur.com/EYAmbe4.png" group-title="Filmes e Séries",A&E HD
-http://170.83.49.66:8083/AEHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Pvid2iH.png" group-title="Filmes e Séries",Adrenalina Pura TV
 https://amg00740-sofa-amg00740c7-lg-br-7305.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF: tvg-logo="http://www.fontedecanais.sh/logos/canais/amc.png" -1 tvg-id="amchd" group-title="Filmes e Séries",AMC HD
-http://170.83.49.66:8083/AMCHD/index.m3u8
 #EXTINF: tvg-logo="http://www.fontedecanais.sh/logos/canais/axn.png" -1 group-title="Filmes e Séries",AXN HD
 http://170.83.16.50/AXN/index.m3u8
-#EXTINF: tvg-logo="http://www.fontedecanais.sh/logos/canais/axn.png" -1 group-title="Filmes e Séries",AXN HD
-http://170.83.49.66:8083/AXNHD/index.m3u8
 #EXTINF: tvg-logo="https://raphmx00.com/Variedades/e_fhd.png" -1 group-title="Filmes e Séries",Cine Trianon TV
 https://amogonetworx-grjngo-1-eu.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="film-arts-hd" tvg-logo="https://i.imgur.com/gLqV8bf.png" group-title="Filmes e Séries",Film & Arts HD
@@ -409,20 +375,14 @@ http://170.83.16.50/SONY_CHANNEL/index.m3u8
 https://cdn-5.nxplay.com.br/SONY_CHANNEL/mono.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="Filmes e Séries",Sãony Movies HD
 http://170.83.16.50/SONY_MOVIES/index.m3u8
-#EXTINF: tvg-logo="https://raphmx00.com/Variedades/e_fhd.png" -1 group-title="Filmes e Séries",SONY ONE CLASSIC
-https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/playlist.m3u8
 #EXTINF: tvg-logo="https://imgur.com/RxETCgZ.png" -1 tvg-name="Space HD" group-title="Filmes e Séries",Space HD
 http://170.83.16.50/SPACE/index.m3u8
-#EXTINF:-1 tvg-id="space" tvg-logo="https://imgur.com/RxETCgZ.png" group-title="Filmes e Séries",Space HD
-http://170.83.49.66:8083/SPACEHD/index.m3u8
 #EXTINF: tvg-logo="https://raphmx00.com/tcm.png" -1 tvg-name="Tcm HD" group-title="Filmes e Séries",Tcm HD
 http://170.83.16.50/TCM/index.m3u8
 #EXTINF:-1 tvg-logo="http://mgeb.space/assets/covers/2265c2702f99558ae8c7290957ef23b5.jpg" group-title="Filmes e Séries",TCM 10 ()
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
 #EXTINF: tvg-logo="https://raphmx00.com/Variedades/e_fhd.png" -1 tvg-id="movie-channel" group-title="Filmes e Séries",The Movie Channel
 https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8
-#EXTINF:-1 tvg-id="TNT" tvg-logo="https://imgur.com/kA3ov0x.png" group-title="Filmes e Séries",TNT HD
-http://170.83.49.66:8083/TNTHD/index.m3u8
 #EXTINF: tvg-logo="https://imgur.com/kA3ov0x.png" -1 tvg-name="TNT" group-title="Filmes e Séries",TNT
 http://170.83.16.50/TNT/index.m3u8
 #EXTINF: tvg-logo="https://imgur.com/kA3ov0x.png" -1 tvg-name="TNT Novelas HD" group-title="Filmes e Séries",TNT Novelas HD
@@ -439,8 +399,6 @@ https://cdn-5.nxplay.com.br/TCM/playlist.m3u8
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TIsk5zN.png" group-title="Filmes e Séries",TV Universal
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="ANIMAL_PLANET" tvg-logo="https://imgur.com/dgGgYjc.png" group-title="Documentários",Animal Planet HD
-http://170.83.49.66:8083/ANIMALPLANETHD/index.m3u8
 #EXTINF:-1 tvg-id="animal_planet_hd" tvg-logo="https://imgur.com/t97qwNh.png" group-title="Documentários",Animal Planet HD
 https://cdn-5.nxplay.com.br/ANIMAL_PLANET/mono.m3u8
 #EXTINF: tvg-logo="https://imgur.com/t97qwNh.png" -1 tvg-name="Animal Planet" group-title="Documentários",Animal Planet
@@ -453,8 +411,6 @@ https://cdn-5.nxplay.com.br/ARTE1/mono.m3u8
 http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="Documentários",Canal Futura HD
 http://186.219.52.187/futura/index.m3u8
-#EXTINF:-1 tvg-id="discoverychannel" tvg-logo="https://i.imgur.com/5IxIFJ0.png" group-title="Documentários",Discovery Channel HD
-http://170.83.49.66:8083/DISCOVERYCHANNELHD/index.m3u8
 #EXTINF:-1 tvg-id="discovery_hd" tvg-logo="https://i.imgur.com/5IxIFJ0.png" group-title="Documentários",Discovery Channel HD
 https://cdn-5.nxplay.com.br/DISCOVERY_CHANNEL/mono.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/5IxIFJ0.png" -1 tvg-name="Discovery Channel" group-title="Documentários",Discovery Channel
@@ -465,62 +421,42 @@ https://cdn-5.nxplay.com.br/DISCOVERY_HH/mono.m3u8
 http://170.83.16.50/DISCOVERY_HOME_HEALTH/index.m3u8
 #EXTINF: tvg-logo="http://logos.imperioapps.top/DISCOVERY_ID.png" -1 tvg-name="Discovery Id HD" group-title="Documentários",Discovery Id HD
 http://170.83.16.50/DISCOVERY_ID/index.m3u8
-#EXTINF:-1 tvg-id="discoveryscience" tvg-logo="https://imgur.com/1Hm6dQU.png" group-title="Documentários",Discovery Science HD
-http://170.83.49.66:8083/DISCOVERYSCIENCEHD/index.m3u8
 #EXTINF:-1 tvg-id="discovery_science_hd" tvg-logo="https://imgur.com/1Hm6dQU.png" group-title="Documentários",Discovery Science HD
 https://cdn-5.nxplay.com.br/DISCOVERY_SCIENCE/mono.m3u8
 #EXTINF: tvg-logo="https://imgur.com/1Hm6dQU.png" -1 tvg-name="Discovery Science" group-title="Documentários",Discovery Science
 http://170.83.16.50/DISCOVERY_SCIENCE/index.m3u8
-#EXTINF:-1 tvg-id="discoverytheater" tvg-logo="https://imgur.com/NUFWsJ0.png" group-title="Documentários",Discovery Theater HD
-http://170.83.49.66:8083/DISCOVERYTHEATERHD/index.m3u8
 #EXTINF:-1 tvg-id="discovery_theater_hd" tvg-logo="https://imgur.com/NUFWsJ0.png" group-title="Documentários",Discovery Theater HD
 https://cdn-5.nxplay.com.br/DISCOVERY_THEATER/mono.m3u8
 #EXTINF: tvg-logo="https://imgur.com/NUFWsJ0.png" -1 tvg-name="Discovery Theater" group-title="Documentários",Discovery Theater
 http://170.83.16.50/DISCOVERY_THEATER/index.m3u8
-#EXTINF:-1 tvg-id="discoveryturbo" tvg-logo="https://image.xumo.com/v1/channels/channel/99951438/168x168.png?type=color_onBlack" group-title="Documentários",Discovery Turbo HD
-http://170.83.49.66:8083/DISCOVERYTURBOHD/index.m3u8
 #EXTINF:-1 tvg-id="discovery_turbo_hd" tvg-logo="http://logos.imperioapps.top/DISCOVERY_TURBO_4K.png" group-title="Documentários",Discovery Turbo HD
 https://cdn-5.nxplay.com.br/DISCOVERY_TURBO/mono.m3u8
 #EXTINF: tvg-logo="http://www.fontedecanais.sh/logos/canais/discoveryturbo.png" -1 tvg-name="Discovery Turbo" group-title="Documentários",Discovery Turbo
 http://170.83.16.50/DISCOVERY_TURBO/index.m3u8
 #EXTINF: tvg-logo="https://imgur.com/6sTkahx.png" -1 tvg-name="Discovery World HD" group-title="Documentários",Discovery World HD
 http://170.83.16.50/DISCOVERY_WORLD/index.m3u8
-#EXTINF:-1 tvg-id="discoveryworld" tvg-logo="https://imgur.com/6sTkahx.png" group-title="Documentários",Discovery World HD
-http://170.83.49.66:8083/DISCOVERYWORLDHD/index.m3u8
-#EXTINF: tvg-logo="http://www.fontedecanais.sh/logos/canais/futura.png" -1 group-title="Documentários",Futura HD
-http://170.83.49.66:8083/FUTURAHD/index.m3u8
 #EXTINF:-1 tvg-id="history_hd" tvg-logo="https://raphmx00.com/history.png" group-title="Documentários",History HD
 https://cdn-5.nxplay.com.br/HISTORY/mono.m3u8
 #EXTINF:-1 tvg-id="history-2-hd" tvg-logo="https://imgur.com/0rNNqVy.png" group-title="Documentários",History 2 HD
 https://cdn-5.nxplay.com.br/HISTORY_2/mono.m3u8
-#EXTINF: tvg-logo="https://raphmx00.com/discoveryid.png" -1 tvg-id="investigationdiscoveryid" group-title="Documentários",Investigation Discovery
-http://170.83.49.66:8083/DISCOVERYIDHD/index.m3u8
 #EXTINF:-1 tvg-id="rt-documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a0/RT_logo.svg" group-title="Documentários",RT Documentary
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
 #EXTINF: tvg-logo="https://raphmx00.com/Variedades/e_fhd.png" -1 group-title="Documentários",RT Documentary
 https://rt-rtd.rttv.com/live/rtdoc/playlist_1600Kb.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/Mu8O6CV.png" -1 group-title="Documentários",SESC TV HD
-http://170.83.49.66:8083/SESCTVHD/index.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/Mu8O6CV.png" -1 group-title="Documentários",SESC TV HD
 http://186.219.52.187/sesc_tv/index.m3u8
-#EXTINF:-1 tvg-id="box-kids" tvg-logo="https://boxbrazil.tv.br/wp-content/uploads/2021/04/box-kids-logo.png" group-title="Infantil",Box Kids HD
-http://170.83.49.66:8083/BOXKIDSHD/index.m3u8
 #EXTINF: tvg-logo="https://imgur.com/dlTmblr.png" -1 tvg-name="Cartoon Network HD" group-title="Infantil",Cartoon Network HD
 http://170.83.16.50/CARTOON/index.m3u8
 #EXTINF:-1 tvg-id="cartoonito-hd" tvg-logo="https://imgur.com/WxKCkhL.png" group-title="Infantil",Cartoonito HD
 https://cdn-5.nxplay.com.br/CARTOONITO/mono.m3u8
 #EXTINF: tvg-logo="https://imgur.com/cEE3Bv1.png" -1 tvg-name="Cartoonito" group-title="Infantil",Cartoonito
 http://170.83.16.50/CARTOONITO/index.m3u8
-#EXTINF:-1 tvg-id="discoverykids" tvg-logo="https://imgur.com/WxKCkhL.png" group-title="Infantil",Discovery Kids HD
-http://170.83.49.66:8083/DISCOVERYKIDSHD/index.m3u8
 #EXTINF:-1 tvg-id="discovery_kids_hd" tvg-logo="https://imgur.com/WxKCkhL.png" group-title="Infantil",Discovery Kids HD
 https://cdn-5.nxplay.com.br/DISCOVERY_KIDS/mono.m3u8
 #EXTINF: tvg-logo="https://imgur.com/WxKCkhL.png" -1 tvg-name="Discovery Kids" group-title="Infantil",Discovery Kids
 http://170.83.16.50/DISCOVERY_KIDS/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="Infantil",DumDum HD
 http://186.219.52.187/zoomoo/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/y4pkxH3/Qtc8-M2-PG-400x400.jpg" group-title="Infantil",E!
-https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/y4pkxH3/Qtc8-M2-PG-400x400.jpg" group-title="Infantil",E!
 https://cdn-5.nxplay.com.br/DREAMWORKS/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jML1u4O.png" group-title="Infantil",Geekdot
@@ -541,8 +477,6 @@ https://cdn-5.nxplay.com.br/TOONCAST/tracks-v1a1/mono.m3u8
 http://170.83.16.50/TOONCAST/index.m3u8
 #EXTINF: tvg-logo="http://186.202.209.140/placeholder.png" -1 group-title="Infantil",TV KIDMAIS
 https://stmv1.transmissaodigital.com/tvkidmais/tvkidmais/playlist.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="Infantil",TV Ra Tim Bum HD
-http://170.83.49.66:8083/TVRATIMBUMHD/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="Infantil",TV Ra Tim Bum HD
 http://186.219.52.187/ratimbum/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wM9xXhc.png" group-title="Variedades",Alternativa WebTV
@@ -625,8 +559,6 @@ https://cdn-5.nxplay.com.br/TLC_BR/mono.m3u8
 https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5dcde0657444a40009cd2422/colorLogoPNG_1778796418782.png" group-title="Variedades",TV Estilo
 https://stmv8.samcast.com.br/tvestilo/tvestilo/playlist.m3u8
-#EXTINF: tvg-logo="http://mgeb.space/assets/covers/2265c2702f99558ae8c7290957ef23b5.jpg" -1 tvg-logo="" group-title="Variedades",TV Show Fortaleza ()
-https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/zoHBxn1.png" -1 group-title="Variedades",TVNBN
 https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TQKRfvo.png" group-title="Variedades",Universo TV
@@ -641,14 +573,10 @@ https://cdn-5.nxplay.com.br/AGRO_MAIS/mono.m3u8
 https://cdn-5.nxplay.com.br/CANAL_DO_BOI/mono.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/pVM5MhS.png" -1 tvg-name="Canal do Boi" group-title="Agro",Canal do Boi
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/wnYsE3O.png" -1 group-title="Agro",Terra Viva HD
-http://170.83.49.66:8083/TERRAVIVAHD/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/wnYsE3O.png" -1 tvg-name="Terra Viva" group-title="Agro",Terra Viva
 http://170.83.16.50/TERRA_VIVA/index.m3u8
 #EXTINF:-1 tvg-logo="http://i.imgur.com/0idNHMj.png" group-title="Agro",Terra Viva
 https://cdn-5.nxplay.com.br/TERRA_VIVA/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/HGfTJwt/ADBTV.jpg" group-title="Religioso",ADB TV
-https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZqhizdP.png" group-title="Religioso",Boas Novas
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="cancao_nova_hd" tvg-logo="https://raphmx00.com/Religioso/canção_nova_tv_sd.png" group-title="Religioso",Canção Nova HD
@@ -665,8 +593,6 @@ https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
 http://186.219.52.187/seculo21/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/mP1qfp2.png" -1 group-title="Religioso",Rede Vida HD
 http://186.219.52.187/rede_vida/index.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/pVM5MhS.png" -1 group-title="Religioso",RIT TV HD
-http://170.83.49.66:8083/RITHD/index.m3u8
 #EXTINF:-1 tvg-id="rit-tv-hd" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="Religioso",RIT TV HD
 https://cdn-5.nxplay.com.br/RIT_TV/mono.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/pVM5MhS.png" -1 group-title="Religioso",RIT TV Full HD
@@ -675,8 +601,6 @@ https://acesso.ecast.site:3648/live/ritlive.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/kxrja0X.png" -1 group-title="Religioso",TV Aparecida HD
 http://170.83.16.50/TV_APARECIDA/index.m3u8
-#EXTINF:-1 tvg-id="TV_APARECIDA" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="Religioso",TV Aparecida HD
-http://170.83.49.66:8083/TVAPARECIDAHD/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/kxrja0X.png" -1 group-title="Religioso",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/vjbGYxO.png" -1 group-title="Religioso",TV Cancao Nova HD
@@ -693,8 +617,6 @@ http://186.219.52.187/pai_eterno/index.m3u8
 https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif" group-title="Música",Lamore Rock Show WebTV
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/CDPCF2X.png" -1 group-title="Música",Music Box Brazil HD
-http://170.83.49.66:8083/MUSICBOXBRASILHD/index.m3u8
 #EXTINF: tvg-logo="http://186.202.209.140/placeholder.png" -1 group-title="Música",STINGRAY SPA
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=3027
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="Música",Trace Brazuca
