@@ -1,0 +1,121 @@
+#EXTM3U
+#EXTINF:-1 group-title="TV Aberta",CNT
+http://186.219.52.187/cnt/index.m3u8
+#EXTINF:-1 group-title="TV Aberta",RedeTV!
+http://170.83.16.50/REDE_TV/index.m3u8
+#EXTINF:-1 group-title="TV Aberta",RedeTV! (Alt)
+http://186.219.52.187/rede_tv/index.m3u8
+#EXTINF:-1 group-title="TV Aberta",TV Brasil
+http://186.219.52.187/tv_brasil/index.m3u8
+#EXTINF:-1 group-title="TV Aberta",TV Cultura
+http://170.83.16.50/CULTURA/index.m3u8
+#EXTINF:-1 group-title="TV Aberta",TV Cultura (Alt)
+http://186.219.52.187/cultura/index.m3u8
+#EXTINF:-1 group-title="TV Aberta",TV Gazeta
+http://186.219.52.187/gazeta/index.m3u8
+#EXTINF:-1 group-title="TV Aberta",TV Justiça
+http://170.83.16.50/TV_JUSTICA/index.m3u8
+#EXTINF:-1 group-title="TV Aberta",TV Senado
+http://170.83.16.50/TV_SENADO/index.m3u8
+#EXTINF:-1 group-title="Filmes e Séries",AXN
+http://170.83.16.50/AXN/index.m3u8
+#EXTINF:-1 group-title="Filmes e Séries",Lifetime
+http://170.83.16.50/LIFETIME/index.m3u8
+#EXTINF:-1 group-title="Filmes e Séries",Sony Channel
+http://170.83.16.50/SONY_CHANNEL/index.m3u8
+#EXTINF:-1 group-title="Filmes e Séries",Sony Movies
+http://170.83.16.50/SONY_MOVIES/index.m3u8
+#EXTINF:-1 group-title="Filmes e Séries",Space
+http://170.83.16.50/SPACE/index.m3u8
+#EXTINF:-1 group-title="Filmes e Séries",TCM
+http://170.83.16.50/TCM/index.m3u8
+#EXTINF:-1 group-title="Filmes e Séries",TNT
+http://170.83.16.50/TNT/index.m3u8
+#EXTINF:-1 group-title="Filmes e Séries",TNT Novelas
+http://170.83.16.50/TNT_NOVELAS/index.m3u8
+#EXTINF:-1 group-title="Filmes e Séries",TNT Séries
+http://170.83.16.50/TNT_SERIES/index.m3u8
+#EXTINF:-1 group-title="Esportes",BandSports
+http://170.83.16.50/BAND_SPORTS/index.m3u8
+#EXTINF:-1 group-title="Esportes",ESPN
+http://170.83.16.50/ESPN/index.m3u8
+#EXTINF:-1 group-title="Esportes",Fish TV
+http://170.83.16.50/FISH_TV/index.m3u8
+#EXTINF:-1 group-title="Esportes",Fish TV (Alt)
+http://186.219.52.187/fishtv/index.m3u8
+#EXTINF:-1 group-title="Esportes",WooHoo
+http://170.83.16.50/WOOHOO/index.m3u8
+#EXTINF:-1 group-title="Notícias",Al Jazeera
+http://170.83.16.50/ALJAZEERA/index.m3u8
+#EXTINF:-1 group-title="Notícias",BandNews
+http://170.83.16.50/BAND_NEWS/index.m3u8
+#EXTINF:-1 group-title="Notícias",CNN Brasil
+http://170.83.16.50/CNN_BRASIL/index.m3u8
+#EXTINF:-1 group-title="Notícias",DW
+http://170.83.16.50/DW/index.m3u8
+#EXTINF:-1 group-title="Notícias",Jovem Pan News
+http://186.219.52.187/jp_news/index.m3u8
+#EXTINF:-1 group-title="Notícias",Record News
+http://170.83.16.50/RECORD_NEWS/index.m3u8
+#EXTINF:-1 group-title="Notícias",Record News (Alt)
+http://186.219.52.187/record_news/index.m3u8
+#EXTINF:-1 group-title="Documentários",Animal Planet
+http://170.83.16.50/ANIMAL_PLANET/index.m3u8
+#EXTINF:-1 group-title="Documentários",Arte 1
+http://170.83.16.50/ARTE_1/index.m3u8
+#EXTINF:-1 group-title="Documentários",Canal Futura
+http://170.83.16.50/FUTURA/index.m3u8
+#EXTINF:-1 group-title="Documentários",Canal Futura (Alt)
+http://186.219.52.187/futura/index.m3u8
+#EXTINF:-1 group-title="Documentários",Discovery Channel
+http://170.83.16.50/DISCOVERY_CHANNEL/index.m3u8
+#EXTINF:-1 group-title="Documentários",Discovery Home & Health
+http://170.83.16.50/DISCOVERY_HOME_HEALTH/index.m3u8
+#EXTINF:-1 group-title="Documentários",Discovery ID
+http://170.83.16.50/DISCOVERY_ID/index.m3u8
+#EXTINF:-1 group-title="Documentários",Discovery Science
+http://170.83.16.50/DISCOVERY_SCIENCE/index.m3u8
+#EXTINF:-1 group-title="Documentários",Discovery Theater
+http://170.83.16.50/DISCOVERY_THEATER/index.m3u8
+#EXTINF:-1 group-title="Documentários",Discovery Turbo
+http://170.83.16.50/DISCOVERY_TURBO/index.m3u8
+#EXTINF:-1 group-title="Documentários",Discovery World
+http://170.83.16.50/DISCOVERY_WORLD/index.m3u8
+#EXTINF:-1 group-title="Documentários",History
+http://170.83.16.50/HISTORY/index.m3u8
+#EXTINF:-1 group-title="Infantil",Cartoon Network
+http://170.83.16.50/CARTOON/index.m3u8
+#EXTINF:-1 group-title="Infantil",Cartoonito
+http://170.83.16.50/CARTOONITO/index.m3u8
+#EXTINF:-1 group-title="Infantil",Discovery Kids
+http://170.83.16.50/DISCOVERY_KIDS/index.m3u8
+#EXTINF:-1 group-title="Infantil",Tooncast
+http://170.83.16.50/TOONCAST/index.m3u8
+#EXTINF:-1 group-title="Variedades",HGTV
+http://170.83.16.50/HGTV/index.m3u8
+#EXTINF:-1 group-title="Variedades",RAI Italia
+http://170.83.16.50/RAI_ITALIA/index.m3u8
+#EXTINF:-1 group-title="Variedades",TLC
+http://170.83.16.50/TLC/index.m3u8
+#EXTINF:-1 group-title="Agro",AgroCanal
+http://186.219.52.187/agro_canal/index.m3u8
+#EXTINF:-1 group-title="Agro",AgroMais
+http://170.83.16.50/AGRO_MAIS/index.m3u8
+#EXTINF:-1 group-title="Agro",Canal do Boi
+http://170.83.16.50/CANAL_DO_BOI/index.m3u8
+#EXTINF:-1 group-title="Agro",Canal do Boi (Alt)
+http://186.219.52.187/canal_do_boi/index.m3u8
+#EXTINF:-1 group-title="Agro",Terra Viva
+http://170.83.16.50/TERRA_VIVA/index.m3u8
+#EXTINF:-1 group-title="Religioso",Canção Nova
+http://170.83.16.50/CANCAO_NOVA/index.m3u8
+#EXTINF:-1 group-title="Religioso",Canção Nova (Alt)
+http://186.219.52.187/cancao_nova/index.m3u8
+#EXTINF:-1 group-title="Religioso",Novo Tempo
+http://186.219.52.187/novo_tempo/index.m3u8
+#EXTINF:-1 group-title="Religioso",Rede Vida
+http://186.219.52.187/rede_vida/index.m3u8
+#EXTINF:-1 group-title="Religioso",TV Aparecida
+http://170.83.16.50/TV_APARECIDA/index.m3u8
+#EXTINF:-1 group-title="Religioso",TV Evangelizar
+http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
